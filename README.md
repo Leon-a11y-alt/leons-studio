@@ -11,7 +11,7 @@ Plain HTML, CSS and JavaScript with no build step.
 | `assets/about.js` | About section: stat numbers count up, background circles drift. Put your photo at `assets/me.jpg` |
 | `assets/contact.js` | Sends the Contact form through Netlify Forms (works once the site is on Netlify) |
 | `assets/projects.js` | The Projects card stack (scroll, drag, hover to lift, filters). The cards come from the `<ul class="cs-data">` list in `index.html`, so edit that list to change them |
-| `assets/logo-astronaut.svg` / `.png` | Logo and browser-tab icon |
+| `assets/logo.svg` / `favicon.svg` | The bracket-L logo (header) and browser-tab icon |
 
 The navigation links don't open new pages. Each one scrolls to its section (`#projects`, `#achievements`, `#about`, `#contact`) below the hero.
 
