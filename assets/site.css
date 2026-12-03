@@ -320,6 +320,7 @@ a { color: inherit; text-decoration: none; }
 .ct-desc { max-width: 520px; margin: 0 0 32px; color: var(--muted-foreground); line-height: 1.7; }
 .ct-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 28px; }
 .ct-list li { display: flex; align-items: center; gap: 14px; min-width: 0; }
+.ct-list li:first-child { grid-column: 1 / -1; } /* the email address needs the full width */
 .ct-list li > span:last-child { display: flex; flex-direction: column; min-width: 0; font-size: .82rem; color: var(--muted-foreground); }
 .ct-list b { font-size: .92rem; font-weight: 600; color: var(--foreground); }
 .ct-list a { overflow-wrap: anywhere; transition: color .15s; }
